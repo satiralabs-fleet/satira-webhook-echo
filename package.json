@@ -1,0 +1,1 @@
+{"description":"Zero-dependency webhook echo and health endpoint for free-tier hosting slots","engines":{"node":">=18"},"main":"server.js","name":"satira-webhook-echo","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
